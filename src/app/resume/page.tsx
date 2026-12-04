@@ -40,7 +40,7 @@ export default function ResumePage() {
           </div>
           <div className="sub2">B.S. Computer Science and Engineering &middot; Santa Clara, CA</div>
           <p className="note">
-            Certifications: AI Fluency Framework &amp; Foundations (Anthropic, June 2026) &middot; Claude 101 (Anthropic,
+            Certifications: AI Fluency Framework &amp; Foundations (Anthropic, June 2026), Claude 101 (Anthropic,
             July 2026)
           </p>
           <p className="note">
@@ -74,6 +74,7 @@ export default function ResumePage() {
               receiving chain
             </li>
             <li>Programmed a Particle Boron 4G LTE module (404X) to publish the data to a Google Sheet on a public Google Site</li>
+            <li>Wrote automated Python unit tests for the project software</li>
           </ul>
         </div>
         <div className="entry">
@@ -110,15 +111,15 @@ export default function ResumePage() {
           </div>
           <ul>
             <li>
-              Built a physical volume knob for an Acura RSX by wiring a repurposed sunroof switch to an Arduino Nano that
-              commands the JVC head unit through its steering wheel remote input
+              Built a physical volume switch for an Acura RSX using a repurposed sunroof switch wired to an Arduino Nano
+              that commands the JVC head unit through its steering wheel remote input
             </li>
             <li>
               Mapped press, hold, and double-tap gestures on one switch to volume, track skip, mute, and voice
               assistant, using command codes found through testing
             </li>
             <li>
-              Soldered and multimeter-tested the connections, and powered the board from the car&apos;s 12V line through
+              Soldered the connections, verified them with a multimeter, and powered the board from the car&apos;s 12V line through
               a buck converter
             </li>
           </ul>
@@ -147,6 +148,16 @@ export default function ResumePage() {
         <h3>Work experience</h3>
         <div className="entry">
           <div className="row">
+            <strong>Music Instructor, Arabesque Conservatory</strong>
+            <span className="when">August 2026 &ndash; Present</span>
+          </div>
+          <div className="sub2">San Ramon, CA</div>
+          <ul>
+            <li>Teach in-home guitar and piano lessons, handling my own scheduling, communication, and curriculum</li>
+          </ul>
+        </div>
+        <div className="entry">
+          <div className="row">
             <strong>General Manager, KSCU 103.3 FM Radio Station</strong>
             <span className="when">June 2025 &ndash; June 2026</span>
           </div>
@@ -158,7 +169,7 @@ export default function ResumePage() {
             </li>
             <li>
               Planned and executed multiple live music events per quarter, coordinating artists, venues, and logistics
-              end-to-end
+              end-to-end, and managed the budget and deadlines for every event
             </li>
             <li>Was solely responsible for staff hiring, station strategy, and day-to-day operations</li>
           </ul>
@@ -188,9 +199,9 @@ export default function ResumePage() {
           <dt>Languages</dt>
           <dd>Python, C, C++, C#, JavaScript, Swift, HTML, CSS</dd>
           <dt>Tools and platforms</dt>
-          <dd>AWS, React, Git/GitHub, VS Code, Xcode, Arduino IDE, Azure DevOps, Jira</dd>
+          <dd>AWS, React, Linux (terminal, SSH), Git/GitHub, VS Code, Xcode, Arduino IDE, Azure DevOps, Jira</dd>
           <dt>AI tools</dt>
-          <dd>Claude chat, Projects, and Claude Code, used in developing Dipstick, the Car Stereo Controller, and my portfolio site</dd>
+          <dd>Claude Chat, Projects, and Claude Code, used in developing Dipstick, the Car Stereo Controller, and my portfolio site</dd>
           <dt>Hardware</dt>
           <dd>Arduino, Particle Boron, RS-485/RS-232, soldering, multimeter testing</dd>
           <dt>Concepts</dt>
