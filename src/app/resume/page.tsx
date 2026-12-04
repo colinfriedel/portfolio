@@ -57,7 +57,7 @@ export default function ResumePage() {
             <strong>Reef Monitoring Communication System</strong>
           </div>
           <div className="sub2">
-            C, RS-485, RS-232, Acoustic Modems, Cellular &middot;{" "}
+            C, CAN, RS-485, RS-232, Acoustic Modems, Cellular &middot;{" "}
             <a href="https://github.com/colinfriedel/IRIS-Senior-Design" target="_blank" rel="noopener">
               github.com/colinfriedel/IRIS-Senior-Design
             </a>
@@ -72,6 +72,10 @@ export default function ResumePage() {
               Wired and programmed an RS-485 interface to buffer sensor data on a Feather Adalogger M0, then converted it
               to RS-232 to drive a Succorfish Delphis acoustic modem that transmitted it through the water to a matching
               receiving chain
+            </li>
+            <li>
+              Wrote CAN bus code on the Feather to send position commands to a servo and read its status back, with
+              recovery logic that returns it to a known state after a power loss
             </li>
             <li>Programmed a Particle Boron 4G LTE module (404X) to publish the data to a Google Sheet on a public Google Site</li>
             <li>Wrote automated Python unit tests for the project software</li>
@@ -148,16 +152,6 @@ export default function ResumePage() {
         <h3>Work experience</h3>
         <div className="entry">
           <div className="row">
-            <strong>Music Instructor, Arabesque Conservatory</strong>
-            <span className="when">August 2026 &ndash; Present</span>
-          </div>
-          <div className="sub2">San Ramon, CA</div>
-          <ul>
-            <li>Teach in-home guitar and piano lessons, handling my own scheduling, communication, and curriculum</li>
-          </ul>
-        </div>
-        <div className="entry">
-          <div className="row">
             <strong>General Manager, KSCU 103.3 FM Radio Station</strong>
             <span className="when">June 2025 &ndash; June 2026</span>
           </div>
@@ -176,10 +170,10 @@ export default function ResumePage() {
         </div>
         <div className="entry">
           <div className="row">
-            <strong>Software Development Intern, NationsBenefits, LLC</strong>
+            <strong>Software Development Intern, NationsBenefits</strong>
             <span className="when">June &ndash; August 2023</span>
           </div>
-          <div className="sub2">Plantation, FL</div>
+          <div className="sub2">Plantation, FL (Remote)</div>
           <ul>
             <li>
               Developed and optimized C# programs to parse and reformat healthcare data files received from external
@@ -203,7 +197,7 @@ export default function ResumePage() {
           <dt>AI tools</dt>
           <dd>Claude Chat, Projects, and Claude Code, used in developing Dipstick, the Car Stereo Controller, and my portfolio site</dd>
           <dt>Hardware</dt>
-          <dd>Arduino, Particle Boron, RS-485/RS-232, soldering, multimeter testing</dd>
+          <dd>Arduino, Particle Boron, CAN, RS-485/RS-232, soldering, multimeter testing</dd>
           <dt>Concepts</dt>
           <dd>Full-stack development, REST APIs, Agile/Scrum, cloud infrastructure, embedded systems</dd>
         </dl>
