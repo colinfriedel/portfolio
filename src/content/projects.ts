@@ -49,6 +49,63 @@ export const projectsIntro =
 
 export const projects: Project[] = [
   {
+    slug: "stayfit",
+    filter: "tech",
+    kind: "iPhone app, in TestFlight beta",
+    title: "StayFit: Daily Rep Goal Tracker",
+    summary: "An iPhone app for hitting a daily rep goal, with streaks, XP and levels, and friends who can see each other's progress.",
+    tags: ["Swift", "SwiftUI", "CloudKit"],
+    image: {
+      src: "/images/projects/stayfit.jpg",
+      alt: "Four StayFit screens: today's rep goals with progress rings, the history calendar and chart, the friends list, and the XP screen",
+    },
+    gallery: [
+      {
+        src: "/images/projects/stayfit-gallery-1.jpg",
+        alt: "Three App Store screenshots: today's goals with a suggestion to raise the pullup target, logging a set of pushups, and the history calendar and chart",
+      },
+      {
+        src: "/images/projects/stayfit-gallery-2.jpg",
+        alt: "Three App Store screenshots: the friends list with streaks and kudos, a friend's profile, and the How XP works screen",
+      },
+    ],
+    detail: {
+      lede: "I wanted a simple way to make sure I hit my pullups, pushups and squats every other day, so I built an app that tracks it and turns it into a game.",
+      facts: [
+        { label: "My role", value: "Everything: design and code" },
+        { label: "Built with", value: "Swift, SwiftUI, SwiftData, CloudKit, WidgetKit, Swift Charts" },
+        { label: "Status", value: "Beta testing with friends on TestFlight" },
+        {
+          label: "Code",
+          value: "github.com/colinfriedel/StayFit",
+          href: "https://github.com/colinfriedel/StayFit",
+        },
+      ],
+      highlights: [
+        "In beta on TestFlight with friends, on its way to the App Store",
+        "XP and bonuses scale with each person's goal, so someone doing 10 pullups a day and someone doing 100 both level up at a fair pace",
+        "Friends feature built on CloudKit with no server of my own: invite codes, kudos, profile photos, and block and report",
+        "Suggests raising a goal when it's getting easy, based on 30 days at the same target, big single sets, or finishing before noon most days",
+        "Stats, streaks and achievements are recomputed from the full history, so rule changes apply to past days too",
+        "Unit tests cover the rules engine: targets, ramp-up, streaks, XP, achievements and goal suggestions",
+      ],
+      features: [
+        "Daily targets per exercise with progress rings and quick set logging",
+        "Streaks with streak freezes, a 16-week history calendar, and daily charts",
+        "XP, levels, and unlockable titles like Calisthenics Queen",
+        "Achievements, including time-of-day ones like clearing before 9 AM",
+        "Optional ramp-up that builds to full targets over a few weeks, and optional automatic goal increases",
+        "Rest-day activities (running, walking, reading, meditating) for extra XP",
+        "Lock Screen widget and reminders",
+      ],
+      learned: [
+        "Sharing data between users with CloudKit",
+        "Designing a points system that stays fair across goal sizes",
+        "Shipping a beta through TestFlight",
+      ],
+    },
+  },
+  {
     slug: "dipstick",
     filter: "tech",
     kind: "iPhone app, in development",
