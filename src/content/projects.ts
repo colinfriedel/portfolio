@@ -52,12 +52,12 @@ export const projects: Project[] = [
     slug: "stayfit",
     filter: "tech",
     kind: "iPhone app, in TestFlight beta",
-    title: "StayFit: Daily Rep Goal Tracker",
+    title: "Gymless: Consistent Workouts",
     summary: "An iPhone app for hitting a daily rep goal, with streaks, XP and levels, and friends who can see each other's progress.",
     tags: ["Swift", "SwiftUI", "CloudKit"],
     image: {
       src: "/images/projects/stayfit.jpg",
-      alt: "Four StayFit screens: today's rep goals with progress rings, the history calendar and chart, the friends list, and the XP screen",
+      alt: "Four Gymless screens: today's rep goals with progress rings, the history calendar and chart, the friends list, and the XP screen",
     },
     gallery: [
       {
@@ -77,14 +77,14 @@ export const projects: Project[] = [
         { label: "Status", value: "Beta testing with friends on TestFlight" },
         {
           label: "Code",
-          value: "github.com/colinfriedel/StayFit",
-          href: "https://github.com/colinfriedel/StayFit",
+          value: "github.com/colinfriedel/Gymless",
+          href: "https://github.com/colinfriedel/Gymless",
         },
       ],
       highlights: [
         "In beta on TestFlight with friends, on its way to the App Store",
         "XP and bonuses scale with each person's goal, so someone doing 10 pullups a day and someone doing 100 both level up at a fair pace",
-        "Friends feature built on CloudKit with no server of my own: invite codes, kudos, profile photos, and block and report",
+        "Friends feature built on CloudKit with no server of my own: usernames, search and friend requests, invite codes, kudos, profile photos, and block and report",
         "Suggests raising a goal when it's getting easy, based on 30 days at the same target, big single sets, or finishing before noon most days",
         "Stats, streaks and achievements are recomputed from the full history, so rule changes apply to past days too",
         "Unit tests cover the rules engine: targets, ramp-up, streaks, XP, achievements and goal suggestions",
@@ -96,6 +96,7 @@ export const projects: Project[] = [
         "Achievements, including time-of-day ones like clearing before 9 AM",
         "Optional ramp-up that builds to full targets over a few weeks, and optional automatic goal increases",
         "Rest-day activities (running, walking, reading, meditating) for extra XP",
+        "Add friends by username, accept friend requests, or invite someone straight from Contacts",
         "Lock Screen widget and reminders",
       ],
       learned: [
