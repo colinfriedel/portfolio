@@ -11,7 +11,7 @@ export const site = {
   indexable: false,
 
   intro:
-    "Computer science and engineering grad from Santa Clara University, looking for engineering roles where I can solve problems and learn quickly.",
+    "Manufacturing Systems Support Engineer at Slate Auto in Warsaw, Indiana, with a Computer Science & Engineering degree from Santa Clara University. I have a passion for solving problems and learning quickly.",
 
   resumePdf: "/Colin_Friedel_Resume.pdf",
 };
